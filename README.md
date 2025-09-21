@@ -1,2 +1,1 @@
-# python-learning
-задачи и примеры использования python
+# Python Learning
